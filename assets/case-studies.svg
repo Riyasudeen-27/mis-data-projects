@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-label="Case studies — centralized MIS tracker, Power BI dashboards, issue resolution 15 days faster">
+  <defs>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030918"/><stop offset="0.5" stop-color="#0A1E3C"/><stop offset="1" stop-color="#061426"/>
+    </linearGradient>
+    <linearGradient id="kline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="0.65" stop-color="#38BDF8"/><stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="kface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16325C"/><stop offset="1" stop-color="#0A1B33"/>
+    </linearGradient>
+    <linearGradient id="ktop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="kglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.5"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="kgrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="kshadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <clipPath id="kclip"><rect width="1200" height="282" rx="24"/></clipPath>
+  <g clip-path="url(#kclip)" font-family="'Segoe UI', Inter, Arial, sans-serif">
+    <rect width="1200" height="282" fill="url(#kbg)"/>
+    <rect width="1200" height="282" fill="url(#kgrid)"/>
+    <ellipse cx="1020" cy="10" rx="460" ry="260" fill="url(#kglow)">
+      <animate attributeName="cx" values="940;1110;940" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <g><path d="M324 224 L-300 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M370 224 L-150 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M416 224 L0 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M462 224 L150 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M508 224 L300 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M554 224 L450 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M600 224 L600 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M646 224 L750 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M692 224 L900 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M738 224 L1050 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M784 224 L1200 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M830 224 L1350 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M876 224 L1500 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M922 224 L1650 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M968 224 L1800 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1014 224 L1950 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1060 224 L2100 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1106 224 L2250 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1152 224 L2400 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M0 224 H1200" stroke="#38BDF8" stroke-opacity="0.14"/><path d="M0 240 H1200" stroke="#38BDF8" stroke-opacity="0.11"/><path d="M0 258 H1200" stroke="#38BDF8" stroke-opacity="0.08"/></g>
+    <g filter="url(#kshadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.4s" begin="0.0s" repeatCount="indefinite"/>
+      <polygon points="406,50 420,36 420,222 406,236" fill="#071426"/>
+      <polygon points="54,40 68,26 420,26 406,40" fill="#38BDF8" fill-opacity="0.35"/>
+      <rect x="44" y="40" width="362" height="196" rx="16" fill="url(#kface)" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="72" y="92" font-size="23" fill="#F8FAFC" font-weight="750" font-family="Georgia, 'Times New Roman', serif">CENTRALIZED</text><text x="72" y="122" font-size="23" fill="#38BDF8" font-weight="750" font-family="Georgia, 'Times New Roman', serif">MIS TRACKER</text><text x="72" y="162" font-size="16" fill="#A9BCD4">One tracker across 4+ projects;</text><text x="72" y="188" font-size="16" fill="#A9BCD4">30% better leadership visibility.</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5.6s" begin="0.0s" repeatCount="indefinite"/>
+      <polygon points="332.9,63.0 352,74 352,96 332.9,85.0" fill="#1D4ED8" fill-opacity="0.9"/>
+      <polygon points="352,74 371.1,63.0 371.1,85.0 352,96" fill="#0B2140" fill-opacity="0.95"/>
+      <polygon points="352,52 371.1,63.0 352,74 332.9,63.0" fill="#38BDF8" fill-opacity="0.9"/>
+      <polygon points="352,52 371.1,63.0 352,74 332.9,63.0" fill="none" stroke="#FACC15" stroke-opacity="0.55"/>
+    </g>
+    </g><g filter="url(#kshadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.4s" begin="0.55s" repeatCount="indefinite"/>
+      <polygon points="792,50 806,36 806,222 792,236" fill="#071426"/>
+      <polygon points="440,40 454,26 806,26 792,40" fill="#FACC15" fill-opacity="0.35"/>
+      <rect x="430" y="40" width="362" height="196" rx="16" fill="url(#kface)" stroke="#FACC15" stroke-opacity="0.45"/>
+      <text x="458" y="92" font-size="23" fill="#F8FAFC" font-weight="750" font-family="Georgia, 'Times New Roman', serif">BUILT POWER BI</text><text x="458" y="122" font-size="23" fill="#FACC15" font-weight="750" font-family="Georgia, 'Times New Roman', serif">DASHBOARDS</text><text x="458" y="162" font-size="16" fill="#A9BCD4">Daily / weekly / monthly KPI design:</text><text x="458" y="188" font-size="16" fill="#A9BCD4">SLA %, backlog ageing, quality flags.</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5.6s" begin="0.6s" repeatCount="indefinite"/>
+      <polygon points="718.9,63.0 738,74 738,96 718.9,85.0" fill="#1D4ED8" fill-opacity="0.9"/>
+      <polygon points="738,74 757.1,63.0 757.1,85.0 738,96" fill="#0B2140" fill-opacity="0.95"/>
+      <polygon points="738,52 757.1,63.0 738,74 718.9,63.0" fill="#FACC15" fill-opacity="0.9"/>
+      <polygon points="738,52 757.1,63.0 738,74 718.9,63.0" fill="none" stroke="#FACC15" stroke-opacity="0.55"/>
+    </g>
+    </g><g filter="url(#kshadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.4s" begin="1.1s" repeatCount="indefinite"/>
+      <polygon points="1178,50 1192,36 1192,222 1178,236" fill="#071426"/>
+      <polygon points="826,40 840,26 1192,26 1178,40" fill="#38BDF8" fill-opacity="0.35"/>
+      <rect x="816" y="40" width="362" height="196" rx="16" fill="url(#kface)" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="844" y="92" font-size="23" fill="#F8FAFC" font-weight="750" font-family="Georgia, 'Times New Roman', serif">ISSUE RESOLUTION</text><text x="844" y="122" font-size="23" fill="#38BDF8" font-weight="750" font-family="Georgia, 'Times New Roman', serif">15 DAYS FASTER</text><text x="844" y="162" font-size="16" fill="#A9BCD4">Deviation flagging and</text><text x="844" y="188" font-size="16" fill="#A9BCD4">root-cause tracking workflow.</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5.6s" begin="1.2s" repeatCount="indefinite"/>
+      <polygon points="1104.9,63.0 1124,74 1124,96 1104.9,85.0" fill="#1D4ED8" fill-opacity="0.9"/>
+      <polygon points="1124,74 1143.1,63.0 1143.1,85.0 1124,96" fill="#0B2140" fill-opacity="0.95"/>
+      <polygon points="1124,52 1143.1,63.0 1124,74 1104.9,63.0" fill="#38BDF8" fill-opacity="0.9"/>
+      <polygon points="1124,52 1143.1,63.0 1124,74 1104.9,63.0" fill="none" stroke="#FACC15" stroke-opacity="0.55"/>
+    </g>
+    </g>
+    <g>
+      <rect x="-300" y="0" width="170" height="282" fill="#38BDF8" fill-opacity="0.05" transform="skewX(-18)">
+        <animateTransform attributeName="transform" type="translate" values="-60 0;1620 0;-60 0" keyTimes="0;0.55;1" dur="11s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <g fill="#93C5FD">
+        <circle cx="120" cy="242" r="2.5"><animate attributeName="cy" values="242;198;242" dur="7s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.15;0.9;0.15" dur="7s" repeatCount="indefinite"/></circle>
+        <circle cx="1060" cy="70" r="2.5" fill="#FACC15"><animate attributeName="cy" values="70;112;70" dur="6.4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.2;1;0.2" dur="6.4s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="280.5" rx="24" fill="none" stroke="#3B82F6" stroke-opacity="0.3"/>
+  </g>
+</svg>

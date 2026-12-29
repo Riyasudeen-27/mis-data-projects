@@ -1,6 +1,12 @@
-# MIS Data Projects
+<p align="center">
+  <img src="assets/banner.svg" alt="MIS Data Projects — SQL, Excel and Power BI case studies, synthetic data only" width="100%">
+</p>
 
 SQL, Excel and Power BI case studies from five years of MIS reporting and operations work. Every dataset here is synthetic/sample data created for demonstration — no employer or client data.
+
+<p align="center">
+  <img src="assets/case-studies.svg" alt="Case studies — centralized MIS tracker, Power BI dashboards, issue resolution 15 days faster" width="100%">
+</p>
 
 ## Case studies (planned, added one at a time)
 1. **Centralized MIS tracker** — one tracker across 4+ projects; how it improved leadership reporting visibility by 30%.
@@ -14,3 +20,7 @@ SQL, Excel and Power BI case studies from five years of MIS reporting and operat
 
 ## Tools
 Microsoft Excel · Power BI · SQL · Power Query · DAX · ERP
+
+<p align="center">
+  <img src="assets/footer-v4.svg" alt="Accurate, traceable, useful for a decision" width="100%">
+</p>
